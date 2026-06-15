@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0d1b2a">
+<meta name="description" content="高校生向け進路探究・自己理解診断アプリ">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>未来コンパス</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="apple-touch-icon" href="assets/images/icons/icon-192.png">
+</head>
+<body>
+<div id="app">
+  <!-- header -->
+  <header id="app-header" class="hidden">
+    <button id="btn-back" class="btn-icon" onclick="goBack()">&#8592;</button>
+    <h1 id="header-title">未来コンパス</h1>
+    <button id="btn-home" class="btn-icon" onclick="navigate('home')">&#8962;</button>
+  </header>
+
+  <!-- main content -->
+  <main id="app-main"></main>
+
+  <!-- bottom navigation (shown during home + section screens) -->
+  <nav id="bottom-nav" class="hidden">
+    <button class="nav-btn" onclick="navigate('home')" data-screen="home">
+      <span class="nav-icon">🏠</span><span class="nav-label">ホーム</span>
+    </button>
+    <button class="nav-btn" onclick="navigate('quiz')" data-screen="quiz">
+      <span class="nav-icon">🧭</span><span class="nav-label">診断</span>
+    </button>
+    <button class="nav-btn" onclick="navigate('career_world')" data-screen="career_world">
+      <span class="nav-icon">🌍</span><span class="nav-label">職業</span>
+    </button>
+    <button class="nav-btn" onclick="navigate('future_sim')" data-screen="future_sim">
+      <span class="nav-icon">🔮</span><span class="nav-label">未来</span>
+    </button>
+    <button class="nav-btn" onclick="navigate('advisor')" data-screen="advisor">
+      <span class="nav-icon">🦉</span><span class="nav-label">博士</span>
+    </button>
+  </nav>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
